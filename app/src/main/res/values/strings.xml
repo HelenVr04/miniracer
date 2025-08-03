@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Miniracer</string>
+        <string name="start_button">¡A correr!</string>
+        <string name="game_over">GAME OVER</string>
+        <string name="score">Score</string>
+        <string name="record">Record</string>
+        <string name="new_record">¡Nuevo récord!</string>
+        <string name="play_again">Volver a jugar</string>
+        <string name="go_home">Inicio</string>
+        <string name="continuee">Continuar</string>
+        <string name="paused">Juego en pausa</string>
+        <string name="lives">Vidas</string>
+</resources>
